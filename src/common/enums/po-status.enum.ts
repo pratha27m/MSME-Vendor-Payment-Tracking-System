@@ -1,0 +1,6 @@
+export enum POStatus {
+  DRAFT = 'DRAFT',
+  APPROVED = 'APPROVED',
+  PARTIALLY_PAID = 'PARTIALLY_PAID',
+  FULLY_PAID = 'FULLY_PAID',
+}
